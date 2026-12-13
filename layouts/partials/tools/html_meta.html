@@ -26,8 +26,8 @@
         {{- $metaDict = merge $metaDict (dict $key $content) }}
       {{- end }}
     {{- end }}
-    {{- return $metaDict }}
   {{- end }}
 {{- else }}
   {{- warnf "Unable to get remote resource %q" $url }}
 {{- end }}
+{{- return $metaDict }}
